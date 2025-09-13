@@ -1,0 +1,45 @@
+[
+  {
+    "id": "m1",
+    "name": "Combination Skin",
+    "description": "Achieve balance and radiance with our tailored skincare solutions for combination skin.",
+    "price": "68",
+    "image": "images/combination.png"
+  },
+  {
+    "id": "m2",
+    "name": "Oily Skin",
+    "description": "Keep shine at bay and embrace a matte, clear complexion with our oil-control essentials.",
+    "price": "70.49",
+    "image": "images/oily.png"
+  },
+  {
+    "id": "m3",
+    "name": "Sensitive Skin",
+    "description":"Calm, soothe, and nurture delicate skin with our gentle, hypoallergenic formulations.",
+    "price": "70",
+    "image": "images/Sensi.png"
+  },
+  {
+    "id": "m4",
+    "name": "Normal Skin",
+    "description":"Maintain your skin's natural equilibrium and radiance with our nourishing essentials.",
+    "price": "42.99",
+    "image": "images/normal.png"
+  },
+  {
+    "id": "m5",
+    "name": "Dry Skin",
+    "description":"Replenish moisture and restore comfort to dry, thirsty skin with our hydrating wonders.",
+    "price": "50.98",
+    "image": "images/dry.png"
+  },
+  {
+    "id": "m6",
+    "name": "Acne Skin",
+    "description":"Clear up blemishes and maintain a fresh complexion with our acne-targeted skincare essentials.",
+    "price": "49.42",
+    "image": "images/acne.png"
+  }
+  
+]
